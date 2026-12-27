@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Smart App Lock</string>
+    <string name="accessibility_description">Detects when a selected app comes to the foreground so Smart App Lock can show its lock screen. It does not read screen content.</string>
+</resources>
